@@ -1,0 +1,9 @@
+.env
+.python-version
+.vscode/
+__pycache__/
+.qdrant/
+.DS_Store
+.deepeval
+test_example
+testsc
