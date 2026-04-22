@@ -48,6 +48,13 @@ class Settings(BaseSettings):
     # Deep eval
     eval_model: str = "gpt-5.2"
 
+    # Langfuse
+    langfuse_public_key: SecretStr
+    langfuse_secret_key: SecretStr
+    langfuse_base_url: str = "https://us.cloud.langfuse.com"
+    langfuse_prompt_label: str = "production"
+    langfuse_environment: str = "production"    
+
     # Load value from env
     model_config = {"env_file": ".env"}    
 

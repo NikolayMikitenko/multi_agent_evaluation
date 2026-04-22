@@ -3,6 +3,7 @@ from langchain_openai import ChatOpenAI
 from langchain.agents import create_agent
 from tools import web_search, knowledge_search
 from schemas import ResearchPlan
+from prompt_loader import get_text_prompt
 
 settings = Settings()
 
@@ -16,6 +17,7 @@ llm = ChatOpenAI(
 planner = create_agent(
     model=llm,
     tools=[web_search, knowledge_search],
-    system_prompt=PLANNER_SYSTEM_PROMPT,
+    # system_prompt=PLANNER_SYSTEM_PROMPT,
+    system_prompt=get_text_prompt("planner-system-prompt"),
     response_format=ResearchPlan,
 )

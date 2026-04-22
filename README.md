@@ -1,5 +1,50 @@
 # multi_agent_evaluation
 
+# LANGFUSE
+
+## Trace tree
+
+1. trace_tree.png
+   - Langfuse UI → Tracing → open one trace
+   - show full tree with Supervisor + sub-agents + tool calls
+
+![Demo 1](screenshots/1_trace_tree.png)
+![Demo 2](screenshots/1_0_trace_tree.png)
+![Demo 3](screenshots/1_1_planner.png)
+![Demo 4](screenshots/1_2_critic.png)
+
+## Session
+
+2. sessions.png
+   - Langfuse UI → Sessions
+   - show one session grouping multiple traces
+
+![Demo 5](screenshots/2_0_sessions.png)
+![Demo 6](screenshots/2_session_traces.png)
+
+## Prompts
+
+3. prompt_management.png
+   - Langfuse UI → Prompts
+   - show the agent prompts with the production label
+
+![Demo 7](screenshots/3_prompts.png)
+![Demo 8](screenshots/3_1_supervisor_prompt.png)
+
+## Evaluator scores
+
+4. evaluator_scores.png
+   - Langfuse UI → open a trace → Scores tab
+   - show at least 2 automatic evaluator results
+
+![Demo 9](screenshots/4_1_evaluator.png)
+![Demo 10](screenshots/4_2_evaluator.png)
+
+
+---
+
+# Evaluation
+
 DeepEval coverage to the multi-agent
 
 Includes:

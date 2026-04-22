@@ -11,6 +11,7 @@ dependencies = [
     "langchain>=1.2.15",
     "langchain-openai>=1.1.12",
     "langchain-text-splitters>=1.1.1",
+    "langfuse>=4.5.0",
     "pydantic-settings>=2.13.1",
     "pypdf>=6.9.2",
     "qdrant-client>=1.17.1",
